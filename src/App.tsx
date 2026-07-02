@@ -72,7 +72,7 @@ export default function App() {
   async function fetchSimulations() {
     if (!user) return;
     try {
-      const res = await fetch("/api/v1/loans/simulations", {
+      const res = await fetch("/api/v1/loans/my-loans", {
         headers: {
           Authorization: `Bearer ${user.token}`,
         },
@@ -119,7 +119,7 @@ export default function App() {
     if (!confirm("¿Estás seguro de que deseas eliminar esta simulación?")) return;
 
     try {
-      const res = await fetch(`/api/v1/loans/simulate/${id}`, {
+      const res = await fetch(`/api/v1/loans/${id}`, {
         method: "DELETE",
         headers: {
           Authorization: `Bearer ${user.token}`,
@@ -129,6 +129,7 @@ export default function App() {
         setSimulations((prev) => prev.filter((s) => s.id !== id));
         if (selectedSimulation?.id === id) {
           setSelectedSimulation(null);
+          setActiveTab("simulaciones");
         }
       }
     } catch (err) {

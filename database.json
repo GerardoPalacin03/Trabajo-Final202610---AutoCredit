@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "u_byi5mggg8",
+      "email": "juanperez@gmail.com",
+      "password": "juanperez123",
+      "fullName": "Juan Perez",
+      "createdAt": "2026-07-02T08:40:19.367Z"
+    }
+  ],
+  "clients": [
+    {
+      "id": "c_fs09tdt0w",
+      "userId": "u_byi5mggg8",
+      "nombres": "gerardo",
+      "apellidos": "palacin",
+      "dni": "11111111",
+      "telefono": "999999999",
+      "correo": "gerardo.palacinlazo13@gmail.com",
+      "empleador": "empresa 1",
+      "ingresoMensual": 5000,
+      "createdAt": "2026-07-02T08:42:50.791Z"
+    }
+  ],
+  "simulations": [],
+  "settings": {}
+}
